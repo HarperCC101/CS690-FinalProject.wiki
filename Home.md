@@ -42,3 +42,8 @@ Back home, Aria sits at her desk with receipts scattered everywhere. She tries t
 - **UC3:** Linked to FR2, FR3.
   - [Issue 2: Users must be able to set spending limits for each category.](https://github.com/HarperCC101/CS690-FinalProject/issues/2)
   - [Issue 3: The system should show the remaining balance for each category.](https://github.com/HarperCC101/CS690-FinalProject/issues/3)
+
+## Constraints
+
+- The project must use **.NET 8**.
+- The user interface must be a **Console Application**.

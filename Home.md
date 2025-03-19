@@ -28,6 +28,15 @@ Back home, Aria sits at her desk with receipts scattered everywhere. She tries t
 - **UC2:** View remaining budget for each category in real-time.
 - **UC3:** Set limits for each category to help manage spending.
 
+### Functional Requirements (as issues with appropriate priorities):
+- **FR1:** The system must allow for adding expenses and categorizing them in real-time.
+- **FR2:** Users must be able to set spending limits for each category.
+- **FR3:** The system should show the remaining balance for each category.
+
+### Non-Functional Requirements (as issues with appropriate priorities):
+- **NFR1:** The application should have a simple and intuitive user interface.
+- **NFR2:** The system should provide real-time feedback for expense tracking and category balances.
+
 ### Link corresponding requirements to use cases:
 - **UC1:** Linked to FR1, NFR1.
   - [Issue 1: The system must allow for adding expenses and categorizing them in real-time.](https://github.com/HarperCC101/CS690-FinalProject/issues/1)

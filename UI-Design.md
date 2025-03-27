@@ -11,6 +11,7 @@
         * The user is prompted to select a category.
         * The user is prompted to enter the expense amount.
         * The system creates a new transaction record and updates the corresponding category's spent amount.
+        * A confirmation message "Expense added." is displayed.
         * If the category's spending limit is approaching or exceeded, a warning message is displayed.
         * The user is returned to the main menu.
 
@@ -30,6 +31,7 @@
         * The user is prompted to select a category.
         * The user is prompted to enter a new spending limit for the selected category.
         * The system updates the category's spending limit.
+        * A confirmation message "Spending limit updated." is displayed.
         * The user is returned to the main menu.
 
 * **Exit:**

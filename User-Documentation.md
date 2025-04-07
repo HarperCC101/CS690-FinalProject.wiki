@@ -61,14 +61,18 @@ The Budget Tracker application allows you to manage your budget by adding income
     Groceries: Remaining = $17.00 
       [=================== ] 97%
     WARNING: Groceries budget is almost met!
+
     Eating Out: Remaining = $0.00 
       [====================] 100%
     WARNING: Eating Out budget is met!
+
     Entertainment: Remaining = $200.00 
       [                    ] 0%
+
     Communication: Remaining = -$25.00 
       [====================] 100%
     WARNING: Communication budget exceeded!
+
     Miscellaneous: Remaining = $200.00 
       [                    ] 0%
 
@@ -118,7 +122,7 @@ The Budget Tracker application allows you to manage your budget by adding income
     Enter new limit for Groceries:
     ```
     * Type the new numerical value for the spending limit and press Enter.
-    * The console will then refresh, displaying the updated spending limit for the selected category in the "Set Spending Limits for Categories" screen.
+    * The console will then refresh, displaying the updated spending limit and the adjusted visual bar for the selected category in the "Set Spending Limits for Categories" screen.
     * To return to the main menu, navigate to the "Back" option using the arrow keys and press Enter.
 
     **Note:** The process for adding expenses to other categories (Eating Out, Entertainment, Groceries, Miscellaneous) follows the same steps: select the category, enter the amount, and confirm.

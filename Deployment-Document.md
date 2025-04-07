@@ -40,7 +40,7 @@ This document outlines the steps to deploy and run Aria's Budget Tracker applica
         ```
 
 4.  **Running the Application:**
-    * From the directory containing `my-budget-app.dll` and `Budget.db`, and run:
+    * From the directory containing `my-budget-app.dll` and `Budget.db`, run:
         ```bash
         dotnet my-budget-app.dll
         ```

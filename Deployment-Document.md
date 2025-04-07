@@ -27,20 +27,20 @@ This document outlines the steps to deploy and run Aria's Budget Tracker applica
             * Select **"Upload..."** from the context menu.
             * Choose the `budget-tracker-linux-x64.zip` file that you downloaded to your local machine.
             * Once the upload is complete, the `budget-tracker-linux-x64.zip` file will appear in your File Explorer.
-            * Use the `unzip` command to extract the contents of the zip file:
+            * Use the `unzip` command in the **terminal** to extract the contents of the zip file:
                 ```bash
                 unzip budget-tracker-linux-x64.zip
                 ```
             * This will create a directory named `budget-tracker-linux-x64` containing the application files.
 
 3.  **Navigate to the Application Directory:**
-    * Open a terminal and navigate to the `budget-tracker-linux-x64` directory (or the directory where you extracted the files):
+    * Navigate to the `budget-tracker-linux-x64` directory (or the directory where you extracted the files) in the **terminal**:
         ```bash
         cd budget-tracker-linux-x64
         ```
 
 4.  **Running the Application:**
-    * Ensure you are in the directory containing `my-budget-app.dll` and `Budget.db`, and run:
+    * From the directory containing `my-budget-app.dll` and `Budget.db`, and run:
         ```bash
         dotnet my-budget-app.dll
         ```

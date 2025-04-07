@@ -5,7 +5,8 @@ This document outlines the steps to deploy and run Aria's Budget Tracker applica
 ## Prerequisites
 
 * **.NET Runtime:** This application is built using .NET 8.0. The user must have the .NET 8.0 runtime installed on their Linux system. If it's not installed, they can follow the official instructions on the Microsoft .NET website: [https://dotnet.microsoft.com/download/dotnet/8.0](https://dotnet.microsoft.com/download/dotnet/8.0)
-* **SQLite Native Library:** The .NET SQLite library often relies on the native SQLite library being present on the system. The installation command varies depending on the Linux distribution. Here's an example for Debian/Ubuntu:
+* **SQLite Native Library:** The .NET SQLite library often relies on the native SQLite library being present on the system. The installation command varies depending on the Linux distribution. 
+  - Debian/Ubuntu:
     ```bash
     sudo apt-get update
     sudo apt-get install libsqlite3-0

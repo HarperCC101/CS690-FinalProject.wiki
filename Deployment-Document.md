@@ -12,6 +12,7 @@ This document outlines the steps to deploy and run Aria's Budget Tracker applica
     sudo apt-get install libsqlite3-0
     ```
     *(Note: Users on other distributions should use their system's package manager)*
++ **Note for Coursera Environment:** The Coursera-provided VS Code has **both .NET SDK 8.0 and .NET 8.0 Runtime (version 8.0.10)** pre-installed. Additionally, **SQLite version 3.45.3** is also pre-installed.
 
 ## Deployment Steps
 
@@ -21,18 +22,17 @@ This document outlines the steps to deploy and run Aria's Budget Tracker applica
 
 2.  **Extract the Application:**
     * **Command Line:** Use `unzip budget-tracker-linux-x64.zip` in the terminal where you downloaded the file. This will create a `budget-tracker-linux-x64` directory.
-    * **Browser-Based VS Code:**
-        * If you are using a browser-based VS Code environment (such as provided by Coursera):
-            * Open the **File Explorer** (usually the top icon on the left sidebar).
-            * **Right-click** in an empty area of the File Explorer where you want to upload the zip file.
-            * Select **"Upload..."** from the context menu.
-            * Choose the `budget-tracker-linux-x64.zip` file that you downloaded to your local machine.
-            * Once the upload is complete, the `budget-tracker-linux-x64.zip` file will appear in your File Explorer.
-            * Use the `unzip` command in the **terminal** to extract the contents of the zip file:
-                ```bash
-                unzip budget-tracker-linux-x64.zip
-                ```
-            * This will create a directory named `budget-tracker-linux-x64` containing the application files.
+    * **Coursera-provided VS Code:**
+        * Open the **File Explorer** (usually the top icon on the left sidebar).
+        * **Right-click** in an empty area of the File Explorer where you want to upload the zip file.
+        * Select **"Upload..."** from the context menu.
+        * Choose the `budget-tracker-linux-x64.zip` file that you downloaded to your local machine.
+        * Once the upload is complete, the `budget-tracker-linux-x64.zip` file will appear in your File Explorer.
+        * Use the `unzip` command in the **terminal** to extract the contents of the zip file:
+            ```bash
+            unzip budget-tracker-linux-x64.zip
+            ```
+        * This will create a directory named `budget-tracker-linux-x64` containing the application files.
 
 3.  **Navigate to the Application Directory:**
     * Navigate to the `budget-tracker-linux-x64` directory (or the directory where you extracted the files) in the **terminal**:

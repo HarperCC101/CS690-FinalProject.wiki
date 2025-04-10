@@ -21,7 +21,7 @@ This document outlines the steps to deploy and run Aria's Budget Tracker applica
     * Download the `budget-tracker.zip` file to your local machine.
 
 2.  **Extract the Application:**
-    * **Command Line:** Use `unzip budget-tracker.zip` in the terminal where you downloaded the file. This will create a `budget-tracker-linux-x64` directory.
+    * **Command Line:** Use `unzip budget-tracker.zip` in the terminal where you downloaded the file. This will create a `budget-tracker` directory.
     * **Coursera-provided VS Code:**
         * Open the **File Explorer** (usually the top icon on the left sidebar).
         * **Right-click** in an empty area of the File Explorer where you want to upload the zip file.

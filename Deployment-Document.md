@@ -1,6 +1,6 @@
-# Deployment Guide for Aria's Budget Tracker (Linux x64)
+# Deployment Guide for Aria's Budget Tracker
 
-This document outlines the steps to deploy and run Aria's Budget Tracker application on a Linux x64 system.
+This document outlines the steps to deploy and run Aria's Budget Tracker application.
 
 ## Prerequisites
 

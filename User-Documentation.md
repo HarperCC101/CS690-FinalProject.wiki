@@ -1,6 +1,6 @@
-# User Documentation for Aria's Budget Tracker (Linux x64)
+# User Documentation for Aria's Budget Tracker
 
-This document explains how to run and use Aria's Budget Tracker application on a Linux x64 system.
+This document explains how to run and use Aria's Budget Tracker application.
 
 ## Run the Application
 

@@ -53,7 +53,7 @@ This document outlines the steps to deploy and run Aria's Budget Tracker applica
 
 ## Support
 
-If you encounter any issues during deployment or while using the application, please open an issue on the [GitHub Issues](https://github.com/HarperCC101/CS690-FinalProject/issues) page of this repository, providing details about the problem.
+If you encounter any issues during deployment or while using the application, please open an issue on the [GitHub Issues](https://github.com/HarperCC101/CS690-FinalProject/issues) page of this repository.
 
 ---
 

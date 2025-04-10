@@ -18,26 +18,26 @@ This document outlines the steps to deploy and run Aria's Budget Tracker applica
 
 1.  **Download the Release Package:**
     * Go to the [Releases](https://github.com/HarperCC101/CS690-FinalProject/releases) page of this repository.
-    * Download the `budget-tracker-linux-x64.zip` file to your local machine.
+    * Download the `budget-tracker.zip` file to your local machine.
 
 2.  **Extract the Application:**
-    * **Command Line:** Use `unzip budget-tracker-linux-x64.zip` in the terminal where you downloaded the file. This will create a `budget-tracker-linux-x64` directory.
+    * **Command Line:** Use `unzip budget-tracker.zip` in the terminal where you downloaded the file. This will create a `budget-tracker-linux-x64` directory.
     * **Coursera-provided VS Code:**
         * Open the **File Explorer** (usually the top icon on the left sidebar).
         * **Right-click** in an empty area of the File Explorer where you want to upload the zip file.
         * Select **"Upload..."** from the context menu.
-        * Choose the `budget-tracker-linux-x64.zip` file that you downloaded to your local machine.
-        * Once the upload is complete, the `budget-tracker-linux-x64.zip` file will appear in your File Explorer.
+        * Choose the `budget-tracker.zip` file that you downloaded to your local machine.
+        * Once the upload is complete, the `budget-tracker.zip` file will appear in your File Explorer.
         * Use the `unzip` command in the **terminal** to extract the contents of the zip file:
             ```bash
-            unzip budget-tracker-linux-x64.zip
+            unzip budget-tracker.zip
             ```
-        * This will create a directory named `budget-tracker-linux-x64` containing the application files.
+        * This will create a directory named `budget-tracker` containing the application files.
 
 3.  **Navigate to the Application Directory:**
-    * Navigate to the `budget-tracker-linux-x64` directory (or the directory where you extracted the files) in the **terminal**:
+    * Navigate to the `budget-tracker` directory (or the directory where you extracted the files) in the **terminal**:
         ```bash
-        cd budget-tracker-linux-x64
+        cd budget-tracker
         ```
 
 4.  **Running the Application:**

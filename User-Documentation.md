@@ -48,11 +48,11 @@ The Budget Tracker application allows you to manage your budget by adding income
     Enter the amount spent on Communication:
     ```
     * Type the numerical value of the expense (e.g., `100`, no '$' necessary) and press **Enter**.
-    * You will be forwarded to the "View Remaining Budget" section to view the "Budget Status" and the confirmation message that the expense has been added (in cyan):
+    * You will be forwarded to the "View Remaining Budget" section to view the confirmation message that the expense has been added (in cyan) and the "Budget Status":
     ```
-    Budget Status
-
     Expense Added: $100.00 to Communication
+
+    Budget Status
 
     Groceries: Remaining = $17.00 
       [==================  ] 92%
@@ -198,7 +198,7 @@ The Budget Tracker application allows you to manage your budget by adding income
     ```
 ## Notes
 
-* All data is stored in the `Budget.db` file located in the application directory.
+* All data is stored in the `Budget.db` file.
 
 ## Support
 

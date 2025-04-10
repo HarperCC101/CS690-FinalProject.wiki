@@ -202,7 +202,7 @@ The Budget Tracker application allows you to manage your budget by adding income
 
 ## Support
 
-If you encounter any issues while using the application, please open an issue on the [GitHub Issues](https://github.com/HarperCC101/CS690-FinalProject/issues) page of this repository, providing details about the problem you are facing.
+If you encounter any issues while using the application, please open an issue on the [GitHub Issues](https://github.com/HarperCC101/CS690-FinalProject/issues) page of this repository.
 
 ---
 

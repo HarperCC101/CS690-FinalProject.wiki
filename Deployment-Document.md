@@ -4,15 +4,7 @@ This document outlines the steps to deploy and run Aria's Budget Tracker applica
 
 ## Prerequisites
 
-* **.NET Runtime:** This application is built using .NET 8.0. The user must have the .NET 8.0 runtime installed on their Linux system. If it's not installed, they can follow the official instructions on the Microsoft .NET website: [https://dotnet.microsoft.com/download/dotnet/8.0](https://dotnet.microsoft.com/download/dotnet/8.0)
-* **SQLite Native Library:** The .NET SQLite library often relies on the native SQLite library being present on the system. The installation command varies depending on the Linux distribution. For example:
-  - Debian/Ubuntu:
-    ```bash
-    sudo apt-get update
-    sudo apt-get install libsqlite3-0
-    ```
-    *(Note: Users on other distributions should use their system's package manager)*
-+ **Note for Coursera Environment:** The Coursera-provided VS Code has **both .NET SDK 8.0 and .NET 8.0 Runtime (version 8.0.10)** pre-installed. Additionally, **SQLite version 3.45.3** is also pre-installed.
+* **.NET Runtime:** This application is built using .NET 8.0. The user must have the .NET 8.0 runtime installed on their system. If it's not installed, follow the official instructions on the Microsoft .NET website: [https://dotnet.microsoft.com/download/dotnet/8.0](https://dotnet.microsoft.com/download/dotnet/8.0)
 
 ## Deployment Steps
 
@@ -41,14 +33,14 @@ This document outlines the steps to deploy and run Aria's Budget Tracker applica
         ```
 
 4.  **Running the Application:**
-    * From the directory containing `my-budget-app.dll` and `Budget.db`, run:
+    * From the directory containing `my-budget-app.dll` and `Budget.txt`, run:
         ```bash
         dotnet my-budget-app.dll
         ```
 
 ## Notes
 
-* **Database:** The application uses an SQLite database (`Budget.db`) to store your budget information. This file should be located in the same directory as the `my-budget-app.dll` file.
+* **Text File:** The application uses a text file (`Budget.txt`) to store budget information. This file should be located in the same directory as the `my-budget-app.dll` file.
 * **Permissions:** Ensure you have the necessary execute permissions for the .NET runtime and the application files if you encounter any permission-related issues.
 
 ## Support

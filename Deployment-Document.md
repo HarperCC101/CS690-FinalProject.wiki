@@ -13,7 +13,7 @@ This document outlines the steps to deploy and run Aria's Budget Tracker applica
     * Download the `budget-tracker.zip` file to your local machine.
 
 2.  **Extract the Application:**
-    * **Command Line:** Use `unzip budget-tracker.zip` in the terminal where you downloaded the file. This will create a `budget-tracker` directory.
+    * **Command Line:** Use `unzip budget-tracker.zip` in the terminal where you downloaded the file. The contents will display in the current directory.
     * **Coursera-provided VS Code:**
         * Open the **File Explorer** (usually the top icon on the left sidebar).
         * **Right-click** in an empty area of the File Explorer where you want to upload the zip file.
@@ -24,16 +24,10 @@ This document outlines the steps to deploy and run Aria's Budget Tracker applica
             ```bash
             unzip budget-tracker.zip
             ```
-        * This will create a directory named `budget-tracker` containing the application files.
+        * This will extract the contents of the zip file into the current directory.
 
-3.  **Navigate to the Application Directory:**
-    * Navigate to the `budget-tracker` directory (or whatever directory the files are located) in the **terminal**:
-        ```bash
-        cd budget-tracker
-        ```
-
-4.  **Running the Application:**
-    * From the directory containing `my-budget-app.dll` and `Budget.txt`, run:
+3.  **Running the Application:**
+    * From the directory  where you used `unzip` (directory containing `my-budget-app.dll` and `Budget.txt`), run:
         ```bash
         dotnet my-budget-app.dll
         ```

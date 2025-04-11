@@ -198,7 +198,7 @@ The Budget Tracker application allows you to manage your budget by adding income
     ```
 ## Notes
 
-* All data is stored in the `Budget.db` file.
+* All data is stored in the `Budget.txt` file.
 
 ## Support
 

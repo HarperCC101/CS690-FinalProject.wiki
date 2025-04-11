@@ -27,7 +27,7 @@ This document outlines the steps to deploy and run Aria's Budget Tracker applica
         * This will create a directory named `budget-tracker` containing the application files.
 
 3.  **Navigate to the Application Directory:**
-    * Navigate to the `budget-tracker` directory (or the directory where you extracted the files) in the **terminal**:
+    * Navigate to the `budget-tracker` directory (or whatever directory the files are located) in the **terminal**:
         ```bash
         cd budget-tracker
         ```

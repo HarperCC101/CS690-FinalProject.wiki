@@ -17,13 +17,18 @@ git clone https://github.com/HarperCC101/CS690-FinalProject.git
 
 ## Testing the Application
 
-Navigate to the repository **Test** directory:
+1. Navigate to the repository **Root** directory:
 
 ```bash
-cd CS690-FinalProject/Test
+cd CS690-FinalProject/
 ```
 
-Run the test command:
+2. Navigate to the repository **Test** directory:
+```bash
+cd Test/
+```
+
+3. Run the `test` command:
 ```bash
 dotnet test
 ```
@@ -31,12 +36,18 @@ If you see "Passed!" and a summary of passing tests, you have successfully set u
 
 ## Running the Application
 
-Navigate to the application directory:
+1. Navigate to the repository **Root** directory:
+
 ```bash
-cd CS690-FinalProject/my-budget-app
+cd CS690-FinalProject/
 ```
 
-Run the application:
+2. Navigate to the repository **BudgetApp** directory:
+```bash
+cd BudgetApp/
+```
+
+3. Run the application:
 ```bash
 dotnet run
 ```

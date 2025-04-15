@@ -1,0 +1,70 @@
+# Aria's Budget Tracker
+
+This document outlines how to replicate the development environment for Aria's Budget Tracker.
+
+## SDKs & Tools
+
+1.  **Install .NET SDK Version 8:** Download and install the .NET SDK 8 from the official Microsoft page: [.NET SDK](https://dotnet.microsoft.com/en-us/download/dotnet/8.0).
+2.  **Install Git:** Download and install Git from the official Git website: [Git](https://git-scm.com/).
+
+## Clone the Repository
+
+Run the following command to clone the repository to your local machine:
+
+```
+git clone https://github.com/HarperCC101/CS690-FinalProject.git
+```
+
+## Testing the Application
+
+Navigate to the repository **Test** directory:
+
+```bash
+cd CS690-FinalProject/Test
+```
+
+Run the test command:
+```bash
+dotnet test
+```
+If you see "Passed!" and a summary of passing tests, you have successfully set up the development environment.
+
+## Running the Application
+
+Navigate to the application directory:
+```bash
+cd CS690-FinalProject/my-budget-app
+```
+
+Run the application:
+```bash
+dotnet run
+```
+
+## Development
+
+The `master` branch of this repository is protected, so direct commits are not allowed. To contribute to the project, please follow these steps:
+1. Create a Branch
+2. Make Changes
+3. Test Locally
+4. Commit and Push your Branch
+5. Create a Pull Request
+
+## Making a Release
+
+Navigate to the repository root:
+```bash
+cd CS690-FinalProject
+```
+
+Publish the Application:
+```bash
+dotnet publish
+```
+
+Create a zip archive of the published files:
+```bash
+zip -r my-budget-app.zip *
+```
+
+Publish Release.

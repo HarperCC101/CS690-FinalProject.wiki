@@ -17,44 +17,56 @@ git clone https://github.com/HarperCC101/CS690-FinalProject.git
 
 ## Testing the Application
 
-1. Navigate to the directory containing `CS690-FinalProject`.
+1. Run the following command to clone the repository to your local machine:
 
-2. Navigate to the repository **Root** directory:
+    ```bash
+    git clone https://github.com/HarperCC101/CS690-FinalProject.git
+    ```
 
-```bash
-cd CS690-FinalProject
-```
+2. Navigate to the directory containing `CS690-FinalProject`.
 
-3. Navigate to the repository **Test** directory:
-```bash
-cd Test
-```
+3. Navigate to the repository **Root** directory:
 
-4. Run the `test` command:
-```bash
-dotnet test
-```
+    ```bash
+    cd CS690-FinalProject
+    ```
+
+4. Navigate to the repository **Test** directory:
+    ```bash
+    cd Test
+    ```
+
+5. Run the `test` command:
+    ```bash
+    dotnet test
+    ```
 If you see "Passed!" and a summary of passing tests, you have successfully set up the development environment.
 
 ## Running the Application
 
-1. Navigate to the directory containing `CS690-FinalProject`.
+1. Run the following command to clone the repository to your local machine:
 
-2. Navigate to the repository **Root** directory:
+    ```bash
+    git clone https://github.com/HarperCC101/CS690-FinalProject.git
+    ```
 
-```bash
-cd CS690-FinalProject
-```
+2. Navigate to the directory containing `CS690-FinalProject`.
 
-3. Navigate to the repository **BudgetApp** directory:
-```bash
-cd BudgetApp
-```
+3. Navigate to the repository **Root** directory:
 
-4. Run the `run` command:
-```bash
-dotnet run
-```
+    ```bash
+    cd CS690-FinalProject
+    ```
+
+4. Navigate to the repository **BudgetApp** directory:
+    ```bash
+    cd BudgetApp
+    ```
+
+5. Run the `run` command:
+    ```bash
+    dotnet run
+    ```
 
 ## Development
 

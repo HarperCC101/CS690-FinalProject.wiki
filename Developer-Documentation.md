@@ -11,24 +11,26 @@ This document outlines how to replicate the development environment for Aria's B
 
 Run the following command to clone the repository to your local machine:
 
-```
+```bash
 git clone https://github.com/HarperCC101/CS690-FinalProject.git
 ```
 
 ## Testing the Application
 
-1. Navigate to the repository **Root** directory:
+1. Navigate to the directory containing `CS690-FinalProject`.
+
+2. Navigate to the repository **Root** directory:
 
 ```bash
-cd CS690-FinalProject/
+cd CS690-FinalProject
 ```
 
-2. Navigate to the repository **Test** directory:
+3. Navigate to the repository **Test** directory:
 ```bash
-cd Test/
+cd Test
 ```
 
-3. Run the `test` command:
+4. Run the `test` command:
 ```bash
 dotnet test
 ```
@@ -36,18 +38,20 @@ If you see "Passed!" and a summary of passing tests, you have successfully set u
 
 ## Running the Application
 
-1. Navigate to the repository **Root** directory:
+1. Navigate to the directory containing `CS690-FinalProject`.
+
+2. Navigate to the repository **Root** directory:
 
 ```bash
-cd CS690-FinalProject/
+cd CS690-FinalProject
 ```
 
-2. Navigate to the repository **BudgetApp** directory:
+3. Navigate to the repository **BudgetApp** directory:
 ```bash
-cd BudgetApp/
+cd BudgetApp
 ```
 
-3. Run the application:
+4. Run the `run` command:
 ```bash
 dotnet run
 ```

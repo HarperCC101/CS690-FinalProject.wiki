@@ -95,3 +95,11 @@ zip -r my-budget-app.zip *
 ```
 
 Publish Release.
+
+## Support
+
+If you encounter any issues while using the application, please open an issue on the [GitHub Issues](https://github.com/HarperCC101/CS690-FinalProject/issues) page of this repository.
+
+---
+
+Thank you for using Aria's Budget Tracker!

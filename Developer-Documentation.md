@@ -71,11 +71,11 @@ If you see "Passed!" and a summary of passing tests, you have successfully set u
 ## Development
 
 The `master` branch of this repository is protected, so direct commits are not allowed. To contribute to the project, please follow these steps:
-1. Create a Branch
+1. Create Branch
 2. Make Changes
 3. Test Locally
-4. Commit and Push Branch
-5. Create a Pull Request
+4. Commit & Push Branch
+5. Create Pull Request
 
 ## Making a Release
 

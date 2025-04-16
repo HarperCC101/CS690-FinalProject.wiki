@@ -74,7 +74,7 @@ The `master` branch of this repository is protected, so direct commits are not a
 1. Create a Branch
 2. Make Changes
 3. Test Locally
-4. Commit and Push your Branch
+4. Commit and Push Branch
 5. Create a Pull Request
 
 ## Making a Release
